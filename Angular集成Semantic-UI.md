@@ -72,4 +72,7 @@ Error: less version 4.1.1 is not currently supported
 ```
 查看package-lock.json可以看到angular默认的less版本是4.1.1
 
+```
+mango@mango:~/Documents/Angular12/semanticui-angular-project$ npm install less@3.13.1
 
+```
