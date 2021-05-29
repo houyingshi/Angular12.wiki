@@ -76,7 +76,7 @@ Error: less version 4.1.1 is not currently supported
 mango@mango:~/Documents/Angular12/semanticui-angular-project$ npm install less@3.13.1
 
 ```
-
+由于angular和semantic-ui对node、gulp、less都有版本要求，并且存在冲突，所以直接使用全新的本地环境，在项目同一个目录新建一个semantic-ui，并安装semantic-ui
 
 ```
 mango@mango:~/Documents/Angular12$ mkdir semantic-ui
@@ -96,5 +96,11 @@ mango@mango:~/Documents/Angular12/semantic-ui$ npm install semantic-ui --save
 [23:05:13] Finished 'run setup' after 1.92 min
 [23:05:13] Starting 'create install files'...
 
+```
+
+进入semantic目录，并进行build
+```
+mango@mango:~/Documents/Angular12/semantic-ui$ cd semantic/
+mango@mango:~/Documents/Angular12/semantic-ui/semantic$ gulp build
 
 ```
