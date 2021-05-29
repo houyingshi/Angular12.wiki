@@ -104,3 +104,26 @@ mango@mango:~/Documents/Angular12/semantic-ui$ cd semantic/
 mango@mango:~/Documents/Angular12/semantic-ui/semantic$ gulp build
 
 ```
+
+将build的css文件和js文件加入到angular.json文件
+```
+          "options": {
+            "outputPath": "dist/semanticui-angular-project",
+            "index": "src/index.html",
+            "main": "src/main.ts",
+            "polyfills": "src/polyfills.ts",
+            "tsConfig": "tsconfig.app.json",
+            "inlineStyleLanguage": "less",
+            "assets": [
+              "src/favicon.ico",
+              "src/assets"
+            ],
+            "styles": [
+              "src/styles.less",
+              // "../semantic-ui/semantic/dist/semantic.min.css"
+            ],
+            "scripts": [
+              // "../semantic-ui/semantic/dist/semantic.min.js"
+            ]
+          }
+```
