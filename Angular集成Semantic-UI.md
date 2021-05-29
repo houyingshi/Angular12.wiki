@@ -76,3 +76,25 @@ Error: less version 4.1.1 is not currently supported
 mango@mango:~/Documents/Angular12/semanticui-angular-project$ npm install less@3.13.1
 
 ```
+
+
+```
+mango@mango:~/Documents/Angular12$ mkdir semantic-ui
+mango@mango:~/Documents/Angular12$ cd semantic-ui
+mango@mango:~/Documents/Angular12/semantic-ui$ npm install semantic-ui --save
+> semantic-ui@2.4.2 install /home/mango/node_modules/semantic-ui
+> gulp install
+
+[23:03:18] Using gulpfile ~/node_modules/semantic-ui/gulpfile.js
+[23:03:18] Starting 'install'...
+
+[23:03:18] Starting 'run setup'...
+? Set-up Semantic UI Automatic (Use default locations and all components)
+? We detected you are using NPM Nice! Is this your project folder? /home/mango No, let me specify
+? Please enter the absolute path to your project root /home/mango/Documents/Angular12/semanticui-angular-project
+? Where should we put Semantic UI inside your project? semantic/
+[23:05:13] Finished 'run setup' after 1.92 min
+[23:05:13] Starting 'create install files'...
+
+
+```
